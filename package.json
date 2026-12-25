@@ -1,0 +1,23 @@
+{
+  "name": "snowletter",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build --manifest && node service-worker.mjs",
+    "start": "node server.mjs",
+    "test": "node checks/rules.mjs && node checks/scan.mjs && node checks/play.mjs"
+  },
+  "dependencies": {
+    "@noble/ciphers": "^1.3.0",
+    "@noble/hashes": "^1.8.0",
+    "qrcode": "1.5.4",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.180.0",
+    "playwright-core": "1.56.1",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  },
+  "version": "0.1.1"
+}

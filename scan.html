@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>晚灯 · 在同一 Wi-Fi 下扫码</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-content: center;
+        gap: 18px;
+        background: radial-gradient(ellipse at 55% 25%, #2c4c6e, #0c1530 76%);
+        color: #ffedce;
+        text-align: center;
+        font:
+          15px/1.8 'Microsoft YaHei',
+          sans-serif;
+      }
+      article {
+        width: min(91vw, 380px);
+        padding: 28px 12px;
+        border: 1px solid #dac08c77;
+        box-shadow:
+          0 16px 90px #09102799,
+          inset 0 0 0 6px #162442,
+          inset 0 0 0 7px #dac08c40;
+        background: #12213fe6;
+        border-radius: 18px;
+      }
+      h1 {
+        font:
+          500 26px/1.6 'Songti SC',
+          'SimSun',
+          serif;
+        letter-spacing: 3px;
+        margin: 8px 0 19px;
+      }
+      i {
+        font: normal 21px serif;
+        letter-spacing: 7px;
+        color: #eac188;
+      }
+      img {
+        width: 69%;
+        display: block;
+        margin: auto;
+        border-radius: 9px;
+      }
+      p {
+        margin: 12px 0 0;
+      }
+      a {
+        color: #aacbda;
+        letter-spacing: 1px;
+        font-size: 14px;
+      }
+      footer {
+        font-size: 13px;
+        line-height: 1.9;
+        color: #cee1f8;
+      }
+    </style>
+  </head>
+  <body>
+    <article>
+      <i>✧　✦　✧</i>
+      <h1>送你一个<br />只有你拥有的世界</h1>
+      <img alt="同一 Wi-Fi 下扫码" src="{{qr}}" />
+      <p>它还没有名字，等你来。</p>
+      <a href="{{url}}/">{{url}}/</a>
+    </article>
+    <footer>
+      手机和电脑请连接同一 Wi-Fi，保持启动窗口开启。<br />这是临时地址，不能用作正式礼物的长期二维码。<br />离开前请点「更多
+      → 备份与迁移」保存进度。
+    </footer>
+  </body>
+</html>
